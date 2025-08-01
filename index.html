@@ -1,0 +1,281 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Girlfriend's Day 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ffe4e6, #fbcfe8);
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: start;
+      min-height: 100vh;
+      padding: 30px 20px 60px;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 3rem;
+      color: #be123c;
+      margin-bottom: 1rem;
+      animation: fadeInScale 1.2s ease forwards;
+      z-index: 1;
+    }
+
+    p {
+      font-size: 1.3rem;
+      color: #7f1d1d;
+      max-width: 500px;
+      margin: 0 auto 1.5rem;
+      animation: slideUp 1.2s ease forwards;
+      z-index: 1;
+    }
+
+    .image-container {
+      margin: 20px 0;
+      animation: scaleIn 1.5s ease forwards;
+      z-index: 1;
+    }
+
+    .image-container img {
+      width: 300px;
+      border-radius: 1.5rem;
+      border: 4px solid #f43f5e;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      animation: bounceIn 1.5s ease forwards;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 20px;
+      animation: fadeIn 2s ease forwards;
+      z-index: 1;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      animation: pulse 2s infinite;
+    }
+
+    .btn-love {
+      background-color: #e11d48;
+      color: white;
+    }
+
+    .btn-love:hover {
+      background-color: #be123c;
+    }
+
+    .btn-view {
+      background-color: transparent;
+      color: #e11d48;
+      border: 2px solid #e11d48;
+    }
+
+    .btn-view:hover {
+      background-color: #fef2f2;
+    }
+
+    .memories {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 40px 0;
+    }
+
+    .memory-img {
+      width: 180px;
+      border-radius: 1rem;
+      border: 3px dashed #ec4899;
+      padding: 6px;
+      background-color: #fff0f5;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .memory-img:hover {
+      transform: scale(1.05);
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #7f1d1d;
+      animation: fadeIn 3s ease forwards;
+      z-index: 1;
+    }
+
+    @keyframes fadeInScale {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes scaleIn {
+      from { transform: scale(0); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @keyframes bounceIn {
+      0% { transform: scale(0.5); opacity: 0; }
+      60% { transform: scale(1.1); opacity: 1; }
+      80% { transform: scale(0.9); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+
+    .heart {
+      position: absolute;
+      color: #fb7185;
+      animation: floatUp 8s linear infinite, spin 6s linear infinite;
+      font-size: 24px;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(100vh) scale(0.5);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(-10vh) scale(1.2);
+        opacity: 1;
+      }
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .heart-burst {
+      position: fixed;
+      pointer-events: none;
+      z-index: 999;
+      color: #f43f5e;
+      font-size: 18px;
+      transform: translate(-50%, -50%);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="hearts" id="hearts"></div>
+
+  <h1>Happy Girlfriend's Day 💖</h1>
+  <p>
+    You are the most beautiful part of my life. Thank you for being my love, my joy, and my everything. 💕
+  </p>
+
+  <div class="image-container">
+    <img src="./u_mmm.jpeg" alt="Cute Couple">
+  </div>
+
+  <div class="buttons">
+    <button class="btn btn-love">Send Love 💌</button>
+    <button class="btn btn-view">View Our Memories 🌸</button>
+  </div>
+
+  <div class="memories">
+    <img src="./memory.jpeg" alt="Memory 1" class="memory-img">
+    <img src="./memory1.jpeg" alt="Memory 2" class="memory-img">
+  </div>
+
+  <div class="footer">Made with 💗 only for you.</div>
+
+  <audio autoplay loop>
+    <source src="./romantic-music.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <script>
+    const heartsContainer = document.getElementById('hearts');
+    const emojis = ['💖', '🌸', '💫', '💕', '❤️'];
+    for (let i = 0; i < 30; i++) {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = 6 + Math.random() * 4 + 's';
+      heart.style.fontSize = 16 + Math.random() * 20 + 'px';
+      heart.style.top = Math.random() * 100 + 'vh';
+      heartsContainer.appendChild(heart);
+    }
+
+    const btnLove = document.querySelector('.btn-love');
+    btnLove.addEventListener('click', (e) => {
+      for (let i = 0; i < 15; i++) {
+        createBurstHeart(e.clientX, e.clientY);
+      }
+    });
+
+    function createBurstHeart(x, y) {
+      const heart = document.createElement('div');
+      heart.className = 'heart-burst';
+      heart.innerText = '❤️';
+      document.body.appendChild(heart);
+
+      const size = Math.random() * 20 + 10;
+      const angle = Math.random() * 2 * Math.PI;
+      const distance = Math.random() * 80 + 30;
+
+      heart.style.left = `${x}px`;
+      heart.style.top = `${y}px`;
+      heart.style.fontSize = `${size}px`;
+
+      const deltaX = Math.cos(angle) * distance;
+      const deltaY = Math.sin(angle) * distance;
+
+      heart.animate([
+        { transform: `translate(0, 0) scale(1)`, opacity: 1 },
+        { transform: `translate(${deltaX}px, ${deltaY}px) scale(1.5)`, opacity: 0 }
+      ], {
+        duration: 1000 + Math.random() * 500,
+        easing: 'ease-out'
+      });
+
+      setTimeout(() => heart.remove(), 1200);
+    }
+  </script>
+</body>
+
+</html>
